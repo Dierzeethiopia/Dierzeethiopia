@@ -13,9 +13,8 @@
 
 <!-- CONTACT -->
 ## Let’s connect
-- Email: [daa3@williams.edu](mailto:daa3@williams.edu)  
 - LinkedIn: [Dires A. Abatieneh](https://www.linkedin.com/in/dires-a-abatieneh/)  
-- Website: [Dires's Websote](https://diresabatieneh.netlify.app/)
+- Website: [Dires's Websote](https://dires-abatieneh.netlify.app/)
 - Always open to collaboration — DM on LinkedIn or email me!
 
 ---

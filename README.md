@@ -1,4 +1,4 @@
-# Hi — I'm Dires 👋
+# Hi, I'm Dires 👋
 
 
 **Aspiring Software Engineer & AI Engineer** • Computer Science & Mathematics @ Williams College ('28)  

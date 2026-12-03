@@ -96,45 +96,6 @@ func main() {
 
 ---
 
-### 🌟 Featured Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🔭 [Lumen](#)
-AI-powered screen reader assistant that describes UI context with multimodal LLMs.  
-`Python` `PyTorch` `FastAPI` `Accessibility`
-
-</td>
-<td width="50%" valign="top">
-
-#### ⚡ [Raftly](#)
-A from-scratch Raft consensus implementation in Go with chaos testing & live visualizer.  
-`Go` `gRPC` `Distributed Systems`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 📚 [Sage](#)
-RAG study companion that turns lecture notes into adaptive quizzes.  
-`TypeScript` `Next.js` `pgvector` `OpenAI`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧮 [GraphForge](#)
-Interactive algorithm visualizer for shortest paths, flows & matchings.  
-`TypeScript` `React` `D3`
-
-</td>
-</tr>
-</table>
-
----
-
 ### 📊 GitHub Analytics
 
 <p align="center">

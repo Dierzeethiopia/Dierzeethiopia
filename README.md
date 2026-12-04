@@ -96,27 +96,12 @@ func main() {
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=dires&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dires&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dires&theme=tokyonight&hide_border=true" />
-</p>
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=dires&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
----
-
 ### 🤝 Let's Collaborate
 I'm always open to building **innovative, accessibility-focused, transformative tech**.  
-Reach out on [LinkedIn](https://www.linkedin.com/in/dires-a-abatieneh/) or visit my [website](https://dires-abatieneh.netlify.app/).
+Reach out on [LinkedIn](https://www.linkedin.com/in/dires-a-abatieneh/).
 
-> 😅 *Fun fact: my code runs on coffee, late-night brainstorming, and the occasional miracle.*
+> 😅 *Fun fact: I enjoy playing soccer (even most sports games), than watching them.*
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=footer" />
 </p>

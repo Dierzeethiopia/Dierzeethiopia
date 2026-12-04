@@ -103,6 +103,6 @@ Reach out on [LinkedIn](https://www.linkedin.com/in/dires-a-abatieneh/).
 > 😅 *Fun fact: I enjoy playing soccer (even most sports games), than watching them.*
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=footer&text=Enjoyyy&descAlignY=40&descSize=12&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=footer&text=Enjoyyy&fontSize=48&fontColor=ffffff&fontAlignY=38descAlignY=40&descSize=12&animation=fadeIn" />
 </p>
 

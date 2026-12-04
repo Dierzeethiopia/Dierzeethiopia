@@ -61,7 +61,7 @@ func main() {
 </td>
 <td width="50%" valign="top">
 
-#### 🧠 Interests
+#### Interests
 - Backend & distributed systems  
 - LLM agents, RAG & ML infra  
 - Algorithms & competitive programming  

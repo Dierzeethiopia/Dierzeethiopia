@@ -81,7 +81,7 @@ func main() {
 | **Backend Systems** | Scalable, observable, fault-tolerant services — queues, caching, event-driven design |
 | **AI Engineering** | AI agents, LLM pipelines, retrieval-augmented generation, evaluation harnesses |
 | **Algorithms** | Elegant, provably-correct solutions to practical, messy problems |
-| ♿ **Accessible Products** | WCAG-minded interfaces that work for *everyone* |
+| **Accessible Products** | WCAG-minded interfaces that work for *everyone* |
 
 ---
 

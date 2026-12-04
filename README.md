@@ -74,7 +74,7 @@ func main() {
 
 ---
 
-### 🛠️ What I Build
+### What I Build
 
 | Domain | Focus |
 |:--|:--|

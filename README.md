@@ -52,21 +52,21 @@ func main() {
 <tr>
 <td width="50%" valign="top">
 
-#### 🚀 Experience
-- **Slack (Salesforce)** — *SWE Intern, Summer 2026*  
-  Real-time messaging infrastructure, service reliability & developer tooling at scale.
+#### Experience
+- **Slack (Salesforce)** - *SWE Intern, Summer 2026*  
+  Megaphone notifications infrastructure.
 - **Guba Technologies** — *SWE Intern, Summer 2025*  
-  Designed REST/gRPC services in Go, cut p95 latency ~40%, built CI pipelines.
+  Full-Stack development.
 
 </td>
 <td width="50%" valign="top">
 
 #### 🧠 Interests
-- ⚙️ Backend & distributed systems  
-- 🤖 LLM agents, RAG & ML infra  
-- 🧮 Algorithms & competitive programming  
-- ♿ Accessibility-first product design  
-- 💡 Entrepreneurship & 0→1 products  
+- Backend & distributed systems  
+- LLM agents, RAG & ML infra  
+- Algorithms & competitive programming  
+- Accessibility-first product design  
+- Entrepreneurship & 0→1 products  
 
 </td>
 </tr>
@@ -78,14 +78,14 @@ func main() {
 
 | Domain | Focus |
 |:--|:--|
-| 🏗️ **Backend Systems** | Scalable, observable, fault-tolerant services — queues, caching, event-driven design |
-| 🤖 **AI Engineering** | LLM pipelines, retrieval-augmented generation, evaluation harnesses |
-| 🧮 **Algorithms** | Elegant, provably-correct solutions to practical, messy problems |
+| **Backend Systems** | Scalable, observable, fault-tolerant services — queues, caching, event-driven design |
+| **AI Engineering** | AI agents, LLM pipelines, retrieval-augmented generation, evaluation harnesses |
+| **Algorithms** | Elegant, provably-correct solutions to practical, messy problems |
 | ♿ **Accessible Products** | WCAG-minded interfaces that work for *everyone* |
 
 ---
 
-### 🔧 Tech Stack
+### Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=go,python,ts,js,java,cpp,c&perline=7" /><br/><br/>
@@ -96,13 +96,13 @@ func main() {
 
 ---
 
-### 🤝 Let's Collaborate
+### Let's Collaborate
 I'm always open to building **innovative, accessibility-focused, transformative tech**.  
 Reach out on [LinkedIn](https://www.linkedin.com/in/dires-a-abatieneh/).
 
 > 😅 *Fun fact: I enjoy playing soccer (even most sports games), than watching them.*
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=footer&text=Enjoyyy&fontSize=48&fontColor=ffffff&fontAlignY=75descAlignY=70&descSize=12&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=200&section=footer&text=Enjoyyy&fontSize=48&fontColor=ffffff&fontAlignY=40&descAlignY=40&descSize=12&animation=fadeIn" />
 </p>
 
